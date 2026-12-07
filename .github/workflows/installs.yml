@@ -8,6 +8,8 @@ on:
     branches: [main]
     paths:
       - ".github/workflows/installs.yml"
+      - ".github/scripts/refresh-badges.py"
+      - "profile/badges.tsv"
 
 jobs:
   installs:
@@ -47,10 +49,13 @@ jobs:
               > "profile/stars-$repo.json"
           done
 
+      - name: Atualizar badges dinâmicos (servidos pelo repo, sem camo)
+        run: python3 .github/scripts/refresh-badges.py
+
       - name: Commitar contagem
         run: |
           git config user.name "github-actions"
           git config user.email "github-actions@users.noreply.github.com"
-          git add profile/installs-*.json profile/stars-*.json
+          git add profile/installs-*.json profile/stars-*.json profile/badges/
           git commit -m "chore: update extension installs" || exit 0
           git push
