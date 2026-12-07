@@ -20,13 +20,13 @@ jobs:
       - name: Somar instalações (VS Code Marketplace + Open VSX)
         run: |
           set -euo pipefail
-          for ext in reflect-android kit-dev-brasil; do
+          for ext in reflect-android kit-dev-brasil caret-midnight; do
             vscode=$(curl -sf -X POST 'https://marketplace.visualstudio.com/_apis/public/gallery/extensionquery' \
               -H 'Content-Type: application/json' \
               -H 'Accept: application/json;api-version=7.1-preview.1' \
               -d "{\"filters\":[{\"criteria\":[{\"filterType\":7,\"value\":\"GabrielCordeiro.$ext\"}]}],\"flags\":256}" \
-              | jq '[.results[0].extensions[0].statistics[] | select(.statisticName == "install") | .value] | first // 0 | floor')
-            openvsx=$(curl -sf "https://open-vsx.org/api/GabrielCordeiro/$ext" | jq '.downloadCount // 0')
+              | jq '[(.results[0].extensions[0].statistics // [])[] | select(.statisticName == "install") | .value] | first // 0 | floor')
+            openvsx=$(curl -s "https://open-vsx.org/api/GabrielCordeiro/$ext" | jq '.downloadCount // 0')
             total=$((vscode + openvsx))
             echo "$ext: vscode=$vscode openvsx=$openvsx total=$total"
             jq -n --arg msg "$total" \
