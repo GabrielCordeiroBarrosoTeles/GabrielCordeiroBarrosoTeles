@@ -15,7 +15,7 @@
 
 Desenvolvedor **Full Stack** com foco em **Mobile** e **Back-end**. Construo produtos de ponta a ponta: **APIs REST** em **Node.js/NestJS** e **PHP/Laravel**, interfaces em **React** e **Next.js**, e apps **Android e iOS** com **React Native (Expo)** e **Kotlin Multiplatform**, sempre em **TypeScript** quando possível.
 
-No dia a dia trabalho com **plataformas de mobilidade urbana** em produção (apps de motorista e passageiro, painéis administrativos e APIs) e mantenho produtos próprios: três **extensões open source para VS Code**, um **assistente de IA no WhatsApp** e um **app Android publicado na Play Store**.
+No dia a dia trabalho com **plataformas de mobilidade urbana** em produção (apps de motorista e passageiro, painéis administrativos e APIs) e mantenho produtos próprios: quatro **extensões open source para VS Code**, um **assistente de IA no WhatsApp** e um **app Android publicado na Play Store**.
 
 Valorizo **arquitetura de software**, **Clean Code**, **SOLID**, **design patterns**, **testes automatizados** (100% de cobertura nos meus projetos), **CI/CD** e **performance**.
 
@@ -35,7 +35,7 @@ Valorizo **arquitetura de software**, **Clean Code**, **SOLID**, **design patter
 
 <table>
   <tr>
-    <td align="center" valign="top" width="33%">
+    <td align="center" valign="top" width="50%">
       <br/>
       <a href="https://github.com/GabrielCordeiroBarrosoTeles/reflect-android"><img src="assets/cache/167db4fc.png" alt="Logo do Reflect for Android" width="96"/></a>
       <h3>Reflect for Android</h3>
@@ -49,7 +49,7 @@ Valorizo **arquitetura de software**, **Clean Code**, **SOLID**, **design patter
       <img src="assets/cache/e3b2f1bd.svg" alt="TypeScript"/> <img src="assets/cache/a889c0e6.svg" alt="React Native"/> <img src="assets/cache/01cd8336.svg" alt="Android"/>
       <br/><br/>
     </td>
-    <td align="center" valign="top" width="33%">
+    <td align="center" valign="top" width="50%">
       <br/>
       <a href="https://github.com/GabrielCordeiroBarrosoTeles/kit-dev-brasil"><img src="assets/cache/1a418e9e.png" alt="Logo do Kit Dev Brasil" width="96"/></a>
       <h3>Kit Dev Brasil</h3>
@@ -63,7 +63,9 @@ Valorizo **arquitetura de software**, **Clean Code**, **SOLID**, **design patter
       <img src="assets/cache/e3b2f1bd.svg" alt="TypeScript"/> <img src="assets/cache/206f670d.svg" alt="VS Code Extension"/> <img src="assets/cache/bc04b2dd.svg" alt="PIX"/>
       <br/><br/>
     </td>
-    <td align="center" valign="top" width="33%">
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="50%">
       <br/>
       <a href="https://github.com/GabrielCordeiroBarrosoTeles/midnight-pro"><img src="assets/cache/8ede04fd.png" alt="Logo do Caret Midnight" width="96"/></a>
       <h3>Caret Midnight</h3>
@@ -74,6 +76,19 @@ Valorizo **arquitetura de software**, **Clean Code**, **SOLID**, **design patter
       <a href="https://marketplace.visualstudio.com/items?itemName=GabrielCordeiro.caret-midnight"><img src="assets/cache/89420bee.svg" alt="Instalar no VS Code" height="24"/></a> <a href="https://github.com/GabrielCordeiroBarrosoTeles/midnight-pro"><img src="assets/cache/834d0dd1.svg" alt="Ver código" height="24"/></a>
       <br/><br/>
       <img src="assets/cache/e3b2f1bd.svg" alt="TypeScript"/> <img src="assets/cache/206f670d.svg" alt="VS Code Extension"/>
+      <br/><br/>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <br/>
+      <a href="https://github.com/GabrielCordeiroBarrosoTeles/phpstorm-look"><img src="assets/cache/phpstorm-look.png" alt="Logo do PhpStorm Look" width="96"/></a>
+      <h3>PhpStorm Look</h3>
+      <sub><b>TEMA + KEYMAP VS CODE · OPEN SOURCE</b></sub>
+      <p><a href="https://github.com/GabrielCordeiroBarrosoTeles/phpstorm-look/stargazers"><img src="profile/badges/psl-stars.svg" alt="Estrelas no GitHub"/></a> <a href="https://github.com/GabrielCordeiroBarrosoTeles/phpstorm-look/releases/latest"><img src="profile/badges/psl-version.svg" alt="Versão da extensão"/></a></p>
+      <p>O VS Code com cara, atalhos e jeito do PhpStorm New UI: temas Dark e Light, ícones, Blade colorido e o keymap inteiro (Shift Shift, Cmd+B, Alt+Enter). Inspirado no PhpStorm, não oficial.</p>
+      <sub><b>INSTALAR</b></sub><br/>
+      <a href="https://github.com/GabrielCordeiroBarrosoTeles/phpstorm-look/releases/latest"><img src="assets/cache/baixar-vsix.svg" alt="Baixar o .vsix" height="24"/></a> <a href="https://github.com/GabrielCordeiroBarrosoTeles/phpstorm-look"><img src="assets/cache/834d0dd1.svg" alt="Ver código" height="24"/></a>
+      <br/><br/>
+      <img src="assets/cache/e3b2f1bd.svg" alt="TypeScript"/> <img src="assets/cache/206f670d.svg" alt="VS Code Extension"/> <img src="assets/cache/php-tech.svg" alt="PHP"/>
       <br/><br/>
     </td>
   </tr>

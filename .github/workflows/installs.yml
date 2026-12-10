@@ -41,7 +41,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          for repo in reflect-android kit-dev-brasil midnight-pro; do
+          for repo in reflect-android kit-dev-brasil midnight-pro phpstorm-look; do
             stars=$(gh api "repos/GabrielCordeiroBarrosoTeles/$repo" --jq '.stargazers_count')
             echo "$repo: $stars"
             jq -n --arg msg "$stars" \
