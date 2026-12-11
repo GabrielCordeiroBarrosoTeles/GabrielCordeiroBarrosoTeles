@@ -35,11 +35,6 @@ jobs:
               '{schemaVersion: 1, label: "instalações", message: $msg, color: "007ACC"}' \
               > "profile/installs-$ext.json"
           done
-          soma=$(jq -s 'map(.message | tonumber) | add' profile/installs-reflect-android.json profile/installs-kit-dev-brasil.json profile/installs-caret-midnight.json)
-          echo "total: $soma"
-          jq -n --arg msg "$soma" \
-            '{schemaVersion: 1, label: "instalações somadas", message: $msg, color: "007ACC"}' \
-            > profile/installs-total.json
 
       - name: Contar estrelas no GitHub
         env:
