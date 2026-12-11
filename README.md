@@ -40,7 +40,8 @@ Valorizo **arquitetura de software**, **Clean Code**, **SOLID**, **design patter
       <p><b>App, site e sistema. Do rabisco ao deploy.</b></p>
       <p>085 é o DDD de Fortaleza. A 085 é a minha oficina de software: a ideia chega crua, a gente desenha, monta, testa e só entrega quando roda bem no celular de quem vai usar. Todos os projetos abaixo são dela.</p>
       <a href="https://github.com/085oficina"><img src="assets/cache/conhecer-085.svg" alt="Conhecer a 085 Oficina" height="28"/></a>
-      <p><a href="https://085oficina.com.br">085oficina.com.br</a> &nbsp;&nbsp; <a href="https://play.google.com/store/apps/dev?id=7820603556666644142">Nossos apps no Google Play</a></p>
+      <a href="https://085oficina.com.br"><img src="assets/cache/site-085.svg" alt="085oficina.com.br" height="28"/></a>
+      <a href="https://play.google.com/store/apps/dev?id=7820603556666644142"><img src="assets/cache/play-085.svg" alt="Apps da 085 no Google Play" height="28"/></a>
     </td>
   </tr>
 </table>
