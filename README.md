@@ -76,6 +76,8 @@ Valorizo **arquitetura de software**, **Clean Code**, **SOLID**, **design patter
 
 ### Extensões para VS Code
 
+<p align="center"><img src="profile/badges/installs-total.svg" alt="Instalações somadas das extensões (VS Code + Open VSX)" height="32"/></p>
+
 <table>
   <tr>
     <td align="center" valign="top" width="50%">
