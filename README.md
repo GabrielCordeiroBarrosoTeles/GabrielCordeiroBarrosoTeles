@@ -15,7 +15,7 @@
 
 Desenvolvedor **Full Stack** com foco em **Mobile** e **Back-end**. Construo produtos de ponta a ponta: **APIs REST** em **Node.js/NestJS** e **PHP/Laravel**, interfaces em **React** e **Next.js**, e apps **Android e iOS** com **React Native (Expo)** e **Kotlin Multiplatform**, sempre em **TypeScript** quando possível.
 
-No dia a dia trabalho com **plataformas de mobilidade urbana** em produção (apps de motorista e passageiro, painéis administrativos e APIs) e mantenho produtos próprios: quatro **extensões open source para VS Code**, um **assistente de IA no WhatsApp** e um **app Android publicado na Play Store**.
+No dia a dia trabalho com **plataformas de mobilidade urbana** em produção (apps de motorista e passageiro, painéis administrativos e APIs). Também sou fundador da **[085 Oficina de Software](https://github.com/085oficina)**, minha empresa em Fortaleza, onde ficam meus produtos: o **Tô Lembrado**, o **Bora Passear** e quatro **extensões open source para VS Code**.
 
 Valorizo **arquitetura de software**, **Clean Code**, **SOLID**, **design patterns**, **testes automatizados** (100% de cobertura nos meus projetos), **CI/CD** e **performance**.
 
@@ -31,72 +31,20 @@ Valorizo **arquitetura de software**, **Clean Code**, **SOLID**, **design patter
 
 ---
 
-## Extensões para VS Code
+## 085 Oficina de Software
 
 <table>
   <tr>
-    <td align="center" valign="top" width="50%">
-      <br/>
-      <a href="https://github.com/GabrielCordeiroBarrosoTeles/reflect-android"><img src="assets/cache/167db4fc.png" alt="Logo do Reflect for Android" width="96"/></a>
-      <h3>Reflect for Android</h3>
-      <sub><b>EXTENSÃO VS CODE · OPEN SOURCE</b></sub>
-      <p><a href="https://github.com/GabrielCordeiroBarrosoTeles/reflect-android/stargazers"><img src="profile/badges/e886e08f.svg" alt="Estrelas no GitHub"/></a> <a href="https://marketplace.visualstudio.com/items?itemName=GabrielCordeiro.reflect-android"><img src="profile/badges/6f47ed5d.svg" alt="Instalações (VS Code + Open VSX)"/></a> <a href="https://marketplace.visualstudio.com/items?itemName=GabrielCordeiro.reflect-android"><img src="profile/badges/bfb844dc.svg" alt="Versão da extensão"/></a></p>
-      <p>Espelha e controla um celular Android real dentro do VS Code, sem emulador. Inspector de componentes React Native igual ao DevTools do navegador, print e gravação de tela.</p>
-      <sub><b>INSTALAR NO</b></sub><br/>
-      <a href="https://marketplace.visualstudio.com/items?itemName=GabrielCordeiro.reflect-android"><img src="assets/cache/89420bee.svg" alt="Instalar no VS Code" height="24"/></a> <a href="https://open-vsx.org/extension/GabrielCordeiro/reflect-android"><img src="assets/cache/327c41ac.svg" alt="Instalar no Cursor" height="24"/></a><br/>
-      <a href="https://open-vsx.org/extension/GabrielCordeiro/reflect-android"><img src="assets/badge-antigravity.svg" alt="Instalar no Antigravity" height="24"/></a> <a href="https://github.com/GabrielCordeiroBarrosoTeles/reflect-android"><img src="assets/cache/834d0dd1.svg" alt="Ver código" height="24"/></a>
-      <br/><br/>
-      <img src="assets/cache/e3b2f1bd.svg" alt="TypeScript"/> <img src="assets/cache/a889c0e6.svg" alt="React Native"/> <img src="assets/cache/01cd8336.svg" alt="Android"/>
-      <br/><br/>
-    </td>
-    <td align="center" valign="top" width="50%">
-      <br/>
-      <a href="https://github.com/GabrielCordeiroBarrosoTeles/kit-dev-brasil"><img src="assets/cache/1a418e9e.png" alt="Logo do Kit Dev Brasil" width="96"/></a>
-      <h3>Kit Dev Brasil</h3>
-      <sub><b>EXTENSÃO VS CODE · OPEN SOURCE</b></sub>
-      <p><a href="https://github.com/GabrielCordeiroBarrosoTeles/kit-dev-brasil/stargazers"><img src="profile/badges/fd959056.svg" alt="Estrelas no GitHub"/></a> <a href="https://marketplace.visualstudio.com/items?itemName=GabrielCordeiro.kit-dev-brasil"><img src="profile/badges/72a6cb54.svg" alt="Instalações (VS Code + Open VSX)"/></a> <a href="https://marketplace.visualstudio.com/items?itemName=GabrielCordeiro.kit-dev-brasil"><img src="profile/badges/df57eb97.svg" alt="Versão da extensão"/></a></p>
-      <p>O 4Devs dentro do VS Code: pessoas e empresas fictícias com CEP, DDD e documentos coerentes, 17 documentos brasileiros, leitura de boleto e PIX de teste com QR code. Tudo offline.</p>
-      <sub><b>INSTALAR NO</b></sub><br/>
-      <a href="https://marketplace.visualstudio.com/items?itemName=GabrielCordeiro.kit-dev-brasil"><img src="assets/cache/89420bee.svg" alt="Instalar no VS Code" height="24"/></a> <a href="https://open-vsx.org/extension/GabrielCordeiro/kit-dev-brasil"><img src="assets/cache/327c41ac.svg" alt="Instalar no Cursor" height="24"/></a><br/>
-      <a href="https://open-vsx.org/extension/GabrielCordeiro/kit-dev-brasil"><img src="assets/badge-antigravity.svg" alt="Instalar no Antigravity" height="24"/></a> <a href="https://github.com/GabrielCordeiroBarrosoTeles/kit-dev-brasil"><img src="assets/cache/834d0dd1.svg" alt="Ver código" height="24"/></a>
-      <br/><br/>
-      <img src="assets/cache/e3b2f1bd.svg" alt="TypeScript"/> <img src="assets/cache/206f670d.svg" alt="VS Code Extension"/> <img src="assets/cache/bc04b2dd.svg" alt="PIX"/>
-      <br/><br/>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" valign="top" width="50%">
-      <br/>
-      <a href="https://github.com/GabrielCordeiroBarrosoTeles/midnight-pro"><img src="assets/cache/8ede04fd.png" alt="Logo do Caret Midnight" width="96"/></a>
-      <h3>Caret Midnight</h3>
-      <sub><b>TEMA VS CODE · OPEN SOURCE</b></sub>
-      <p><a href="https://github.com/GabrielCordeiroBarrosoTeles/midnight-pro/stargazers"><img src="profile/badges/6b0f8ee2.svg" alt="Estrelas no GitHub"/></a> <a href="https://marketplace.visualstudio.com/items?itemName=GabrielCordeiro.caret-midnight"><img src="profile/badges/008bb287.svg" alt="Instalações (VS Code + Open VSX)"/></a> <a href="https://marketplace.visualstudio.com/items?itemName=GabrielCordeiro.caret-midnight"><img src="profile/badges/ebc06eb5.svg" alt="Versão da extensão"/></a></p>
-      <p>Tema escuro com fundo quase preto e um azul só de destaque. Vem com um comando que aplica um layout limpo no editor e outro que desfaz, devolvendo suas configurações exatamente como estavam.</p>
-      <sub><b>INSTALAR NO</b></sub><br/>
-      <a href="https://marketplace.visualstudio.com/items?itemName=GabrielCordeiro.caret-midnight"><img src="assets/cache/89420bee.svg" alt="Instalar no VS Code" height="24"/></a> <a href="https://github.com/GabrielCordeiroBarrosoTeles/midnight-pro"><img src="assets/cache/834d0dd1.svg" alt="Ver código" height="24"/></a>
-      <br/><br/>
-      <img src="assets/cache/e3b2f1bd.svg" alt="TypeScript"/> <img src="assets/cache/206f670d.svg" alt="VS Code Extension"/>
-      <br/><br/>
-    </td>
-    <td align="center" valign="top" width="50%">
-      <br/>
-      <a href="https://github.com/GabrielCordeiroBarrosoTeles/phpstorm-look"><img src="assets/cache/phpstorm-look.png" alt="Logo do PhpStorm Look" width="96"/></a>
-      <h3>PhpStorm Look</h3>
-      <sub><b>TEMA + KEYMAP VS CODE · OPEN SOURCE</b></sub>
-      <p><a href="https://github.com/GabrielCordeiroBarrosoTeles/phpstorm-look/stargazers"><img src="profile/badges/psl-stars.svg" alt="Estrelas no GitHub"/></a> <a href="https://github.com/GabrielCordeiroBarrosoTeles/phpstorm-look/releases/latest"><img src="profile/badges/psl-version.svg" alt="Versão da extensão"/></a></p>
-      <p>O VS Code com cara, atalhos e jeito do PhpStorm New UI: temas Dark e Light, ícones, Blade colorido e o keymap inteiro (Shift Shift, Cmd+B, Alt+Enter). Inspirado no PhpStorm, não oficial.</p>
-      <sub><b>INSTALAR</b></sub><br/>
-      <a href="https://github.com/GabrielCordeiroBarrosoTeles/phpstorm-look/releases/latest"><img src="assets/cache/baixar-vsix.svg" alt="Baixar o .vsix" height="24"/></a> <a href="https://github.com/GabrielCordeiroBarrosoTeles/phpstorm-look"><img src="assets/cache/834d0dd1.svg" alt="Ver código" height="24"/></a>
-      <br/><br/>
-      <img src="assets/cache/e3b2f1bd.svg" alt="TypeScript"/> <img src="assets/cache/206f670d.svg" alt="VS Code Extension"/> <img src="assets/cache/php-tech.svg" alt="PHP"/>
-      <br/><br/>
+    <td width="200" valign="middle"><a href="https://github.com/085oficina"><img src="assets/085-oficina.jpg" alt="Placa de PARE com o adesivo 085 Oficina de Software" width="200"/></a></td>
+    <td valign="middle">
+      <p><b>App, site e sistema. Do rabisco ao deploy.</b></p>
+      <p>085 é o DDD de Fortaleza. A 085 é a minha oficina de software: a ideia chega crua, a gente desenha, monta, testa e só entrega quando roda bem no celular de quem vai usar. Todos os projetos abaixo são dela.</p>
+      <a href="https://github.com/085oficina"><img src="assets/cache/conhecer-085.svg" alt="Conhecer a 085 Oficina" height="28"/></a>
     </td>
   </tr>
 </table>
 
----
-
-## Outros projetos
+### Produtos
 
 <table>
   <tr>
@@ -114,6 +62,88 @@ Valorizo **arquitetura de software**, **Clean Code**, **SOLID**, **design patter
       <br/><br/>
     </td>
     <td align="center" valign="top" width="50%">
+      <br/>
+      <img src="assets/cache/borapassear.png" alt="Logo do Bora Passear" width="96"/>
+      <h3>Bora Passear</h3>
+      <sub><b>APP DE PASSEIO PRA PET · ANDROID E IOS</b></sub>
+      <p>Cada passeio vira um mapa. O trajeto do cachorro ou do gato desenhado pelo GPS, com tempo, passos, onde ele fez xixi, cocô ou bebeu água, alerta de asfalto quente e carteirinha de vacinas com lembrete.</p>
+      <br/>
+      <img src="assets/cache/a889c0e6.svg" alt="React Native"/> <img src="assets/cache/laravel-tech.svg" alt="Laravel"/> <img src="assets/cache/e3b2f1bd.svg" alt="TypeScript"/>
+      <br/><br/>
+    </td>
+  </tr>
+</table>
+
+### Extensões para VS Code
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <br/>
+      <a href="https://github.com/085oficina/reflect-android"><img src="assets/cache/167db4fc.png" alt="Logo do Reflect for Android" width="96"/></a>
+      <h3>Reflect for Android</h3>
+      <sub><b>EXTENSÃO VS CODE · OPEN SOURCE</b></sub>
+      <p><a href="https://github.com/085oficina/reflect-android/stargazers"><img src="profile/badges/e886e08f.svg" alt="Estrelas no GitHub"/></a> <a href="https://marketplace.visualstudio.com/items?itemName=GabrielCordeiro.reflect-android"><img src="profile/badges/6f47ed5d.svg" alt="Instalações (VS Code + Open VSX)"/></a> <a href="https://marketplace.visualstudio.com/items?itemName=GabrielCordeiro.reflect-android"><img src="profile/badges/bfb844dc.svg" alt="Versão da extensão"/></a></p>
+      <p>Espelha e controla um celular Android real dentro do VS Code, sem emulador. Inspector de componentes React Native igual ao DevTools do navegador, print e gravação de tela.</p>
+      <sub><b>INSTALAR NO</b></sub><br/>
+      <a href="https://marketplace.visualstudio.com/items?itemName=GabrielCordeiro.reflect-android"><img src="assets/cache/89420bee.svg" alt="Instalar no VS Code" height="24"/></a> <a href="https://open-vsx.org/extension/GabrielCordeiro/reflect-android"><img src="assets/cache/327c41ac.svg" alt="Instalar no Cursor" height="24"/></a><br/>
+      <a href="https://open-vsx.org/extension/GabrielCordeiro/reflect-android"><img src="assets/badge-antigravity.svg" alt="Instalar no Antigravity" height="24"/></a> <a href="https://github.com/085oficina/reflect-android"><img src="assets/cache/834d0dd1.svg" alt="Ver código" height="24"/></a>
+      <br/><br/>
+      <img src="assets/cache/e3b2f1bd.svg" alt="TypeScript"/> <img src="assets/cache/a889c0e6.svg" alt="React Native"/> <img src="assets/cache/01cd8336.svg" alt="Android"/>
+      <br/><br/>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <br/>
+      <a href="https://github.com/085oficina/kit-dev-brasil"><img src="assets/cache/1a418e9e.png" alt="Logo do Kit Dev Brasil" width="96"/></a>
+      <h3>Kit Dev Brasil</h3>
+      <sub><b>EXTENSÃO VS CODE · OPEN SOURCE</b></sub>
+      <p><a href="https://github.com/085oficina/kit-dev-brasil/stargazers"><img src="profile/badges/fd959056.svg" alt="Estrelas no GitHub"/></a> <a href="https://marketplace.visualstudio.com/items?itemName=GabrielCordeiro.kit-dev-brasil"><img src="profile/badges/72a6cb54.svg" alt="Instalações (VS Code + Open VSX)"/></a> <a href="https://marketplace.visualstudio.com/items?itemName=GabrielCordeiro.kit-dev-brasil"><img src="profile/badges/df57eb97.svg" alt="Versão da extensão"/></a></p>
+      <p>O 4Devs dentro do VS Code: pessoas e empresas fictícias com CEP, DDD e documentos coerentes, 17 documentos brasileiros, leitura de boleto e PIX de teste com QR code. Tudo offline.</p>
+      <sub><b>INSTALAR NO</b></sub><br/>
+      <a href="https://marketplace.visualstudio.com/items?itemName=GabrielCordeiro.kit-dev-brasil"><img src="assets/cache/89420bee.svg" alt="Instalar no VS Code" height="24"/></a> <a href="https://open-vsx.org/extension/GabrielCordeiro/kit-dev-brasil"><img src="assets/cache/327c41ac.svg" alt="Instalar no Cursor" height="24"/></a><br/>
+      <a href="https://open-vsx.org/extension/GabrielCordeiro/kit-dev-brasil"><img src="assets/badge-antigravity.svg" alt="Instalar no Antigravity" height="24"/></a> <a href="https://github.com/085oficina/kit-dev-brasil"><img src="assets/cache/834d0dd1.svg" alt="Ver código" height="24"/></a>
+      <br/><br/>
+      <img src="assets/cache/e3b2f1bd.svg" alt="TypeScript"/> <img src="assets/cache/206f670d.svg" alt="VS Code Extension"/> <img src="assets/cache/bc04b2dd.svg" alt="PIX"/>
+      <br/><br/>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <br/>
+      <a href="https://github.com/085oficina/midnight-pro"><img src="assets/cache/8ede04fd.png" alt="Logo do Caret Midnight" width="96"/></a>
+      <h3>Caret Midnight</h3>
+      <sub><b>TEMA VS CODE · OPEN SOURCE</b></sub>
+      <p><a href="https://github.com/085oficina/midnight-pro/stargazers"><img src="profile/badges/6b0f8ee2.svg" alt="Estrelas no GitHub"/></a> <a href="https://marketplace.visualstudio.com/items?itemName=GabrielCordeiro.caret-midnight"><img src="profile/badges/008bb287.svg" alt="Instalações (VS Code + Open VSX)"/></a> <a href="https://marketplace.visualstudio.com/items?itemName=GabrielCordeiro.caret-midnight"><img src="profile/badges/ebc06eb5.svg" alt="Versão da extensão"/></a></p>
+      <p>Tema escuro com fundo quase preto e um azul só de destaque. Vem com um comando que aplica um layout limpo no editor e outro que desfaz, devolvendo suas configurações exatamente como estavam.</p>
+      <sub><b>INSTALAR NO</b></sub><br/>
+      <a href="https://marketplace.visualstudio.com/items?itemName=GabrielCordeiro.caret-midnight"><img src="assets/cache/89420bee.svg" alt="Instalar no VS Code" height="24"/></a> <a href="https://github.com/085oficina/midnight-pro"><img src="assets/cache/834d0dd1.svg" alt="Ver código" height="24"/></a>
+      <br/><br/>
+      <img src="assets/cache/e3b2f1bd.svg" alt="TypeScript"/> <img src="assets/cache/206f670d.svg" alt="VS Code Extension"/>
+      <br/><br/>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <br/>
+      <a href="https://github.com/085oficina/phpstorm-look"><img src="assets/cache/phpstorm-look.png" alt="Logo do PhpStorm Look" width="96"/></a>
+      <h3>PhpStorm Look</h3>
+      <sub><b>TEMA + KEYMAP VS CODE · OPEN SOURCE</b></sub>
+      <p><a href="https://github.com/085oficina/phpstorm-look/stargazers"><img src="profile/badges/psl-stars.svg" alt="Estrelas no GitHub"/></a> <a href="https://github.com/085oficina/phpstorm-look/releases/latest"><img src="profile/badges/psl-version.svg" alt="Versão da extensão"/></a></p>
+      <p>O VS Code com cara, atalhos e jeito do PhpStorm New UI: temas Dark e Light, ícones, Blade colorido e o keymap inteiro (Shift Shift, Cmd+B, Alt+Enter). Inspirado no PhpStorm, não oficial.</p>
+      <sub><b>INSTALAR</b></sub><br/>
+      <a href="https://github.com/085oficina/phpstorm-look/releases/latest"><img src="assets/cache/baixar-vsix.svg" alt="Baixar o .vsix" height="24"/></a> <a href="https://github.com/085oficina/phpstorm-look"><img src="assets/cache/834d0dd1.svg" alt="Ver código" height="24"/></a>
+      <br/><br/>
+      <img src="assets/cache/e3b2f1bd.svg" alt="TypeScript"/> <img src="assets/cache/206f670d.svg" alt="VS Code Extension"/> <img src="assets/cache/php-tech.svg" alt="PHP"/>
+      <br/><br/>
+    </td>
+  </tr>
+</table>
+
+---
+
+## Outros projetos
+
+<table>
+  <tr>
+    <td align="center" valign="top">
       <br/>
       <a href="https://ridepromo.com.br"><img src="assets/cache/63f8085f.png" alt="Logo do RidePromo" width="96"/></a>
       <h3>RidePromo</h3>

@@ -42,7 +42,7 @@ jobs:
         run: |
           set -euo pipefail
           for repo in reflect-android kit-dev-brasil midnight-pro phpstorm-look; do
-            stars=$(gh api "repos/GabrielCordeiroBarrosoTeles/$repo" --jq '.stargazers_count')
+            stars=$(gh api "repos/085oficina/$repo" --jq '.stargazers_count')
             echo "$repo: $stars"
             jq -n --arg msg "$stars" \
               '{schemaVersion: 1, label: "estrelas", message: $msg, color: "E3B341", namedLogo: "github", logoColor: "white"}' \
