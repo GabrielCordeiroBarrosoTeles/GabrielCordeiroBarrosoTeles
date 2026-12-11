@@ -40,6 +40,7 @@ Valorizo **arquitetura de software**, **Clean Code**, **SOLID**, **design patter
       <p><b>App, site e sistema. Do rabisco ao deploy.</b></p>
       <p>085 é o DDD de Fortaleza. A 085 é a minha oficina de software: a ideia chega crua, a gente desenha, monta, testa e só entrega quando roda bem no celular de quem vai usar. Todos os projetos abaixo são dela.</p>
       <a href="https://github.com/085oficina"><img src="assets/cache/conhecer-085.svg" alt="Conhecer a 085 Oficina" height="28"/></a>
+      <p><a href="https://085oficina.com.br">085oficina.com.br</a> &nbsp;&nbsp; <a href="https://play.google.com/store/apps/dev?id=7820603556666644142">Nossos apps no Google Play</a></p>
     </td>
   </tr>
 </table>
@@ -55,7 +56,7 @@ Valorizo **arquitetura de software**, **Clean Code**, **SOLID**, **design patter
       <sub><b>ASSISTENTE PESSOAL · WHATSAPP · APP · ALEXA</b></sub>
       <p>Manda do jeito que vier: mensagem, áudio, print, PDF ou boleto. Ele entende, organiza em compromisso, lembrete ou conta e te avisa na hora, no WhatsApp, no celular, no relógio e na Alexa.</p>
       <a href="https://www.amazon.com.br/dp/B0HRB35MXB"><img src="assets/alexa-skill.png" alt="Ative a skill na Alexa" height="40"/></a><br/>
-      <img src="assets/google-play-em-breve.png" alt="Em breve no Google Play" height="40"/> <img src="assets/app-store-em-breve.png" alt="Em breve na App Store" height="40"/><br/><br/>
+      <a href="https://play.google.com/store/apps/details?id=br.com.tolembrado.app"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/pt-br_badge_web_generic.png" alt="Disponível no Google Play" height="58"/></a> <img src="assets/app-store-em-breve.png" alt="Em breve na App Store" height="40"/><br/><br/>
       <a href="https://tolembrado.com.br"><img src="assets/cache/91fc35cd.svg" alt="Conhecer" height="28"/></a>
       <br/><br/>
       <img src="assets/cache/5a353736.svg" alt="NestJS"/> <img src="assets/cache/9d41bd1f.svg" alt="Next.js"/> <img src="assets/cache/2a80455e.svg" alt="Kotlin Multiplatform"/>
